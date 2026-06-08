@@ -1,0 +1,4 @@
+# This file is managed by Puppet
+
+JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+JAVA_OPTS="-Djava.awt.headless=true"
